@@ -30,10 +30,6 @@ This system is built using a modern, decoupled microservices pattern:
 * Secures backend routes securely via JSON Web Tokens (JWT).
 * **Providers:** Integrated with modern authentication flows like **Clerk** / **Supabase Auth**.
 
-### 6. Cloud Deployment Platform
-* **Production Hosting:** [Amazon Web Services (AWS)](https://aws.amazon.com/) utilizing **AWS Elastic Beanstalk** for automated scaling, provisioning, and environment tracking.
-* **Alternative Preview Platforms:** Frontend rendering configured for quick hosting previews via [Vercel](https://vercel.com/).
-
 ---
 
 ## 🔄 System Workflow & Authentication Flow
